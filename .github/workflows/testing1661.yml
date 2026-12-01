@@ -9,5 +9,5 @@ jobs:
         with:
           node-version: latest
           mirror: 'https://mirror.yandex.ru/mirrors/nodejs.org/'
-          force-mirror: false
+          force-mirror: true
           check-latest: true

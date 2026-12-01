@@ -1,0 +1,12 @@
+name: testing-1661
+on: workflow_dispatch
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: KB1RMA/setup-node@christopher-snyder-lmig-force-mirror-input
+        with:
+          node-version: 26
+          mirror: 'https://mirror.yandex.ru/mirrors/nodejs.org/'
+          force-mirror: true

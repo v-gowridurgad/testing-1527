@@ -7,7 +7,7 @@ jobs:
       - uses: actions/checkout@v7
       - uses: KB1RMA/setup-node@christopher-snyder-lmig-force-mirror-input
         with:
-          node-version: 26
+          node-version: latest
           mirror: 'https://mirror.yandex.ru/mirrors/nodejs.org/'
           force-mirror: false
           check-latest: true

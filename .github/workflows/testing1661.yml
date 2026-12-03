@@ -8,7 +8,7 @@ jobs:
       - uses: KB1RMA/setup-node@christopher-snyder-lmig-force-mirror-input
       # - uses: actions/setup-node@v7
         with:
-          node-version: 26
-          mirror: https://mirrors.tuna.tsinghua.edu.cn/nodejs-release/
+          node-version: "20-nightly"
+          mirror: https://mirror.yandex.ru/mirrors/nodejs.org/dist/
           force-mirror: true
           check-latest: true

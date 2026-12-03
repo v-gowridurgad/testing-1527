@@ -1,0 +1,24 @@
+name: test-d-drive-tip
+on: workflow_dispatch
+
+jobs:
+  test:
+    runs-on: windows-latest
+    env:
+      DOTNET_INSTALL_DIR: D:\dotnet
+      NUGET_PACKAGES: D:\nuget\packages
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Setup .NET from fork branch
+        uses: v-priyagupta108/setup-dotnet@docs-d-drive-tip
+        with:
+          dotnet-version: 8.0.x
+
+      - name: Verify paths
+        shell: pwsh
+        run: |
+          echo "DOTNET_INSTALL_DIR=$env:DOTNET_INSTALL_DIR"
+          echo "NUGET_PACKAGES=$env:NUGET_PACKAGES"
+          dotnet --info

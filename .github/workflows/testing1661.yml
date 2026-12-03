@@ -9,5 +9,6 @@ jobs:
       # - uses: actions/setup-node@v7
         with:
           node-version: 26
+          mirror: https://mirrors.tuna.tsinghua.edu.cn/nodejs-release/
           force-mirror: true
           check-latest: true

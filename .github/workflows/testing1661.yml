@@ -9,6 +9,6 @@ jobs:
       # - uses: actions/setup-node@v7
         with:
           node-version: "20-nightly"
-          mirror: https://mirror.yandex.ru/mirrors/nodejs.org/dist/
+          mirror: https://nodejs.org
           force-mirror: true
           check-latest: true

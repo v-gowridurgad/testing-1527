@@ -11,4 +11,4 @@ jobs:
           node-version: "lts/-1"
           mirror: 'https://mirror.yandex.ru/mirrors/nodejs.org/'
           force-mirror: true
-          check-latest: true
+          check-latest: false

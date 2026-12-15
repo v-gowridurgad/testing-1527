@@ -6,9 +6,8 @@ jobs:
     steps:
       - uses: actions/checkout@v7
       - uses: KB1RMA/setup-node@christopher-snyder-lmig-force-mirror-input
-      # - uses: actions/setup-node@v7
         with:
           node-version: 26
-          mirror: https://mirrors.tuna.tsinghua.edu.cn/nodejs-release/
+      
           force-mirror: true
           check-latest: true

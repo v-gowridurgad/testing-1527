@@ -10,6 +10,6 @@ jobs:
         with:
           node-version: 24
           mirror: https://mirror.yandex.ru/mirrors/nodejs.org/
-          allow-alpha: true
+          allow-alpha: false
           force-mirror: true
           

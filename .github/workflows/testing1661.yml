@@ -10,6 +10,6 @@ jobs:
         with:
           node-version: 27
           mirror: https://nodejs.org
-          allow-alpha: true
+          allow-alpha: false
           force-mirror: true
           

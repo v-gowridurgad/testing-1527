@@ -9,7 +9,7 @@ jobs:
       # - uses: actions/setup-node@v7
         with:
           node-version: 24
-          mirror: https://mirror.yandex.ru/mirrors/nodejs.org/
+          mirror: https://nodejs.org
           allow-alpha: false
           force-mirror: true
           

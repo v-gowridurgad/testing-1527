@@ -12,4 +12,4 @@ jobs:
           mirror: https://mirror.yandex.ru/mirrors/nodejs.org/
           allow-alpha: true
           force-mirror: true
-          check-latest: true
+          
